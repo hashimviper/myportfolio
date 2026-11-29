@@ -181,7 +181,7 @@ header.site-header {
   font-weight: 500;
   color: var(--text-sub);
   text-decoration: none;
-  padding: 0.45rem 0.75rem;
+  padding: 0.45rem 0.90rem;
   border-radius: 8px;
   transition: all var(--transition-fast);
 }
