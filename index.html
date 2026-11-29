@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohamed Hashim — Data Analyst | Vehicle Telemetry, Signal Validation & Anomaly Analytics</title>
+  
+  <meta name="description" content="Portfolio of Mohamed Hashim — Data Analyst specializing in Vehicle Telemetry, Signal Validation, Virtual CAN 200 Hz, and Anomaly Analytics. Open to relocation: Germany & UAE.">
+  <meta name="author" content="Mohamed Hashim">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              400: '#38bdf8',
+              500: '#0ea5e9',
+              600: '#0284c7'
+            },
+            dark: {
+              950: '#07090e',
+              900: '#0f1422',
+              850: '#151c2e',
+              800: '#1e293b'
+            }
+          },
+          fontFamily: {
+            sans: ['"Outfit"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#07090e] text-[#e2e8f0] antialiased selection:bg-sky-500/25 selection:text-sky-300">
+
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress-bar"></div>
+
+  <!-- SITE HEADER -->
+  <header class="site-header">
+    <div class="container-custom header-inner">
+      <a href="#hero" class="brand-badge group">
+        <div class="brand-symbol group-hover:scale-105 transition-transform">
+          MH
+        </div>
+        <div>
+          <div class="text-sm font-bold text-white tracking-tight group-hover:text-sky-400 transition-colors">
+            Mohamed Hashim
+          </div>
+          <div class="text-[11px] font-mono text-slate-400">
+            Vehicle Telemetry & Validation
+          </div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-1">
+        <a href="#hero" class="nav-link">Overview</a>
+        <a href="#pillars" class="nav-link">Capabilities</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#education" class="nav-link">Education & Mobility</a>
+      </nav>
+
+      <!-- Right Action Controls -->
+      <div class="flex items-center gap-3">
+        <button id="open-resume-modal" class="btn-outline text-xs py-1.5 px-3.5 hidden sm:inline-flex">
+          <i class="fa-solid fa-file-lines text-sky-400 mr-1.5 text-xs"></i> View CV
+        </button>
+        <a href="#contact" class="btn-solid text-xs py-1.5 px-4">
+          Contact
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- FLOATING NAVIGATION DOCK -->
+  <div class="floating-dock">
+    <a href="#hero" class="dock-item active" title="Overview">
+      <i class="fa-solid fa-compass text-xs"></i>
+      <span>Overview</span>
+    </a>
+    <a href="#pillars" class="dock-item" title="Capabilities">
+      <i class="fa-solid fa-layer-group text-xs"></i>
+      <span>Capabilities</span>
+    </a>
+    <a href="#projects" class="dock-item" title="Projects">
+      <i class="fa-solid fa-folder-open text-xs"></i>
+      <span>Projects</span>
+    </a>
+    <a href="#experience" class="dock-item" title="Experience">
+      <i class="fa-solid fa-briefcase text-xs"></i>
+      <span>Experience</span>
+    </a>
+    <a href="#education" class="dock-item" title="Education">
+      <i class="fa-solid fa-graduation-cap text-xs"></i>
+      <span>Education</span>
+    </a>
+    <a href="#contact" class="dock-item primary" title="Contact">
+      <i class="fa-solid fa-paper-plane text-xs"></i>
+      <span>Contact</span>
+    </a>
+  </div>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="relative pt-24 pb-28">
+
+    <!-- ==========================================================================
+         SECTION 1: HERO & EXECUTIVE SUMMARY
+         ========================================================================== -->
+    <section id="hero" class="reveal-section min-h-[85vh] flex items-center justify-center py-16">
+      <div class="container-custom">
+        
+        <!-- Live System Status Capsule -->
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-10 pb-4 border-b border-white/5">
+          <div class="flex items-center gap-3">
+            <span class="status-pill text-emerald-400 border-emerald-500/20 bg-emerald-500/5">
+              <span class="pulse-indicator emerald"></span> CAN Telemetry Active · 200 Hz
+            </span>
+            <span class="status-pill text-sky-400 border-sky-500/20 bg-sky-500/5 hidden sm:inline-flex">
+              Worst Failover Latency: 55 ms
+            </span>
+          </div>
+
+          <div class="flex items-center gap-2 text-xs font-mono text-slate-300">
+            <i class="fa-solid fa-plane-departure text-sky-400"></i>
+            <span>Open to relocation: <strong class="text-white">Germany & UAE</strong></span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Hero Narrative (7 Cols) -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="section-badge">
+              Data Analyst · Vehicle Telemetry, Signal Validation & Anomaly Analytics
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.12]">
+              I build the <span class="text-gradient-cyan">validation layer</span>, not just the dashboard.
+            </h1>
+
+            <p class="text-slate-300 text-base sm:text-lg leading-relaxed font-light max-w-2xl">
+              Full-time Data Analyst engineering physical-world telemetry and robust validation pipelines: from <strong class="text-white font-medium">virtual CAN telemetry at 200 Hz</strong> with injected sensor faults to a <strong class="text-white font-medium">345,600-reading anomaly pipeline</strong> and an automated <strong class="text-white font-medium">12-climate × 11-surface pre-prototype screening concept</strong>.
+            </p>
+
+            <!-- Quick Foundation Chips -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
+              <div class="reveal-card delay-1 interactive-card p-3 rounded-xl">
+                <div class="text-[10px] font-mono text-slate-400 uppercase">Degree</div>
+                <div class="text-sm font-semibold text-white mt-0.5">B.Tech in AI & Data Science</div>
+                <div class="text-[11px] text-slate-400">M.I.E.T. / Anna Univ</div>
+              </div>
+              <div class="reveal-card delay-2 interactive-card p-3 rounded-xl">
+                <div class="text-[10px] font-mono text-slate-400 uppercase">Languages</div>
+                <div class="text-sm font-semibold text-white mt-0.5">English (Fluent)</div>
+                <div class="text-[11px] text-slate-400">German A1 in progress</div>
+              </div>
+              <div class="reveal-card delay-3 interactive-card p-3 rounded-xl col-span-2 sm:col-span-1">
+                <div class="text-[10px] font-mono text-slate-400 uppercase">Current Role</div>
+                <div class="text-sm font-semibold text-white mt-0.5">SDL Creative Groups</div>
+                <div class="text-[11px] text-emerald-400">Promoted full-time in 1 mo</div>
+              </div>
+            </div>
+
+            <!-- Call to Actions -->
+            <div class="flex flex-wrap items-center gap-3.5 pt-4">
+              <a href="#projects" class="btn-solid">
+                Explore Projects <i class="fa-solid fa-arrow-down ml-1 text-xs"></i>
+              </a>
+              <button data-copy="hashimcomcod@gmai.com" class="btn-outline" title="Copy Email">
+                <i class="fa-regular fa-copy mr-1 text-sky-400"></i> Copy Email
+              </button>
+              <a href="https://github.com/hashimviper" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                <i class="fa-brands fa-github mr-1 text-white"></i> GitHub
+              </a>
+              <a href="https://www.linkedin.com/in/mohamed-hashim-dataanalyst/" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                <i class="fa-brands fa-linkedin mr-1 text-sky-400"></i> LinkedIn
+              </a>
+            </div>
+
+            <!-- Direct Contact Bar -->
+            <div class="pt-4 border-t border-white/5 flex flex-wrap items-center gap-4 text-xs font-mono text-slate-400">
+              <span class="text-white"><i class="fa-solid fa-envelope text-sky-400 mr-1.5"></i> hashimcomcod@gmai.com</span>
+              <span>•</span>
+              <span class="text-white"><i class="fa-solid fa-phone text-emerald-400 mr-1.5"></i> +91 99444 04775</span>
+            </div>
+          </div>
+
+          <!-- Hero Metrics Cards (5 Cols) -->
+          <div class="lg:col-span-5 space-y-4">
+            
+            <div class="reveal-card delay-1 interactive-card p-6 space-y-5">
+              <div class="flex items-center justify-between pb-3 border-b border-white/5">
+                <span class="text-xs font-mono text-slate-400 font-semibold tracking-wider">ENGINEERING BENCHMARKS</span>
+                <span class="text-xs font-mono text-sky-400">VERIFIED METRICS</span>
+              </div>
+
+              <div class="grid grid-cols-2 gap-4">
+                <div class="p-3.5 rounded-xl bg-white/[0.02] border border-white/5">
+                  <div class="text-[10px] font-mono text-slate-400 uppercase">Sampling Rate</div>
+                  <div class="text-3xl font-bold font-mono text-white mt-1" data-count-target="200" data-count-suffix=" Hz">0 Hz</div>
+                  <div class="text-[11px] text-slate-400 mt-0.5">Virtual CAN 5ms Step</div>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-white/[0.02] border border-white/5">
+                  <div class="text-[10px] font-mono text-slate-400 uppercase">Failover Latency</div>
+                  <div class="text-3xl font-bold font-mono text-emerald-400 mt-1" data-count-target="55" data-count-prefix="≤ " data-count-suffix=" ms">0 ms</div>
+                  <div class="text-[11px] text-slate-400 mt-0.5">Worst Reported Delay</div>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-white/[0.02] border border-white/5">
+                  <div class="text-[10px] font-mono text-slate-400 uppercase">Dataset Readings</div>
+                  <div class="text-3xl font-bold font-mono text-sky-400 mt-1" data-count-target="345600">0</div>
+                  <div class="text-[11px] text-slate-400 mt-0.5">Maritime Telemetry Ingested</div>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-white/[0.02] border border-white/5">
+                  <div class="text-[10px] font-mono text-slate-400 uppercase">Pipeline Volume</div>
+                  <div class="text-3xl font-bold font-mono text-amber-400 mt-1" data-count-target="75.96" data-count-suffix="M">0M</div>
+                  <div class="text-[11px] text-slate-400 mt-0.5">BBL Throughput Audited</div>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-white/[0.02] border border-white/5 flex items-center justify-between text-xs font-mono">
+                <span class="text-slate-400">AutoCore Test Matrix:</span>
+                <span class="text-white font-semibold">12 Climates × 11 Surfaces (257 Tests)</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 2: ENGINEERING & ANALYTICS SNAPSHOT (CAPABILITIES)
+         ========================================================================== -->
+    <section id="pillars" class="reveal-section py-20 border-t border-white/5">
+      <div class="container-custom">
+        
+        <div class="max-w-2xl mb-12">
+          <div class="section-badge">
+            Core Competencies
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">
+            Engineering & Analytics Snapshot
+          </h2>
+          <p class="text-slate-400 mt-2 text-sm leading-relaxed font-light">
+            Bridging vehicle telemetry, hardware-in-the-loop validation concepts, enterprise business intelligence, and automated scraping workflows.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <!-- Pillar 1 -->
+          <div class="reveal-card delay-1 interactive-card p-6 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-sky-500/10 border border-sky-500/20 flex items-center justify-center text-sky-400 mb-4 text-base">
+                <i class="fa-solid fa-wave-square"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white">Telemetry & Signals</h3>
+              <p class="text-slate-400 text-xs mt-2 leading-relaxed font-light">
+                Virtual CAN telemetry architectures, 200 Hz high-rate sampling, low-pass EMA signal filtering, sensor-fault injection, and debounced failover state machines.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-white/5 text-[11px] font-mono text-sky-400 font-medium">
+              Virtual CAN · 200 Hz · Debounce
+            </div>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div class="reveal-card delay-2 interactive-card p-6 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 mb-4 text-base">
+                <i class="fa-solid fa-table-cells"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white">Validation & Matrix</h3>
+              <p class="text-slate-400 text-xs mt-2 leading-relaxed font-light">
+                Scenario-matrix test design (12 climates × 11 road surfaces), automated test suite orchestration, anomaly-to-event clustering, and before/after audit reporting.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-white/5 text-[11px] font-mono text-emerald-400 font-medium">
+              Scenario Matrices · 257 Tests
+            </div>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div class="reveal-card delay-3 interactive-card p-6 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 mb-4 text-base">
+                <i class="fa-solid fa-chart-pie"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white">Analytics & SQL/BI</h3>
+              <p class="text-slate-400 text-xs mt-2 leading-relaxed font-light">
+                Advanced Python exploratory data analysis, complex SQL querying, Power BI interactive KPI suites with drill-through views, and departmental performance scoring.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-white/5 text-[11px] font-mono text-purple-400 font-medium">
+              Python · SQL · Power BI (DAX)
+            </div>
+          </div>
+
+          <!-- Pillar 4 -->
+          <div class="reveal-card delay-4 interactive-card p-6 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 mb-4 text-base">
+                <i class="fa-solid fa-diagram-project"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white">Automation & ETL</h3>
+              <p class="text-slate-400 text-xs mt-2 leading-relaxed font-light">
+                Automating recurring reporting and ingestion with n8n workflows, resilient multi-source web scrapers, and automated data cleaning for 4+ quality issue types.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-white/5 text-[11px] font-mono text-amber-400 font-medium">
+              n8n Workflows · Web Scraping
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 3: SELECTED PROJECTS & CASE STUDIES
+         ========================================================================== -->
+    <section id="projects" class="reveal-section py-20 border-t border-white/5">
+      <div class="container-custom">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+          <div>
+            <div class="section-badge">
+              Project Portfolio & Case Studies
+            </div>
+            <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">
+              Selected Systems & Analytics Builds
+            </h2>
+            <p class="text-slate-400 mt-2 text-sm max-w-xl font-light">
+              Click on any project card to inspect the full technical methodology, failure modes, and quantified results.
+            </p>
+          </div>
+
+          <!-- Category Filters -->
+          <div class="flex flex-wrap gap-2 text-xs font-mono">
+            <button data-filter="all" class="filter-tab active">All (8)</button>
+            <button data-filter="telemetry" class="filter-tab">Telemetry & Vehicle</button>
+            <button data-filter="bigdata" class="filter-tab">Big Data & Anomaly</button>
+            <button data-filter="bi" class="filter-tab">Power BI & SQL</button>
+            <button data-filter="automation" class="filter-tab">Automation</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+          <!-- Project Card 1: ApexBrake-Sim -->
+          <div data-project-category="telemetry" class="reveal-card delay-1 interactive-card p-6 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono mb-2">
+                <span class="text-sky-400 font-semibold">ApexBrake-Sim</span>
+                <span class="px-2 py-0.5 rounded bg-sky-500/10 text-sky-400 border border-sky-500/20">200 Hz CAN</span>
+              </div>
+              <h3 class="text-xl font-bold text-white">Dual-Sensor Brake Telemetry & Failover</h3>
+              <p class="text-slate-300 text-xs mt-2.5 leading-relaxed font-light">
+                Simulated two redundant brake sensors at 200 Hz with virtual CAN bus telemetry, injected sensor faults (drift, high-frequency noise, freeze, dropout), and debounced failover state machine with worst reported fault detection latency of 55 ms.
+              </p>
+              
+              <!-- Metrics Pill Grid -->
+              <div class="grid grid-cols-2 gap-2 mt-4 pt-3 border-t border-white/5 font-mono text-xs">
+                <div>
+                  <span class="text-slate-400 block text-[10px]">SAMPLING</span>
+                  <span class="text-white font-semibold">200 Hz (5ms)</span>
+                </div>
+                <div>
+                  <span class="text-slate-400 block text-[10px]">FAILOVER TIME</span>
+                  <span class="text-emerald-400 font-semibold">≤ 55 ms</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-white/5 flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-400">Virtual CAN · State Machine</span>
+              <button data-open-project="apexbrake" class="text-xs font-mono text-sky-400 hover:text-white font-semibold flex items-center gap-1.5 transition-colors">
+                View Case Study <i class="fa-solid fa-arrow-right text-[10px]"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project Card 2: AutoCore -->
+          <div data-project-category="telemetry" class="reveal-card delay-2 interactive-card p-6 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono mb-2">
+                <span class="text-purple-400 font-semibold">AutoCore</span>
+                <span class="px-2 py-0.5 rounded bg-purple-500/10 text-purple-400 border border-purple-500/20">132 Regimes</span>
+              </div>
+              <h3 class="text-xl font-bold text-white">Pre-Prototype Vehicle Validation Concept</h3>
+              <p class="text-slate-300 text-xs mt-2.5 leading-relaxed font-light">
+                Designed an automated screening workflow across 12 climate regions (-40°C Arctic to +52°C Arid) and 11 road surfaces (Glaze Ice, Split-μ, Belgian Cobblestone) with 257 automated tests reported to screen friction and thermal drift.
+              </p>
+              
+              <div class="grid grid-cols-2 gap-2 mt-4 pt-3 border-t border-white/5 font-mono text-xs">
+                <div>
+                  <span class="text-slate-400 block text-[10px]">TEST SUITES</span>
+                  <span class="text-white font-semibold">257 Automated</span>
+                </div>
+                <div>
+                  <span class="text-slate-400 block text-[10px]">BOUNDARY</span>
+                  <span class="text-purple-400 font-semibold">12 × 11 Matrix</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-white/5 flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-400">Scenario Matrix · Stress QA</span>
+              <button data-open-project="autocore" class="text-xs font-mono text-sky-400 hover:text-white font-semibold flex items-center gap-1.5 transition-colors">
+                View Case Study <i class="fa-solid fa-arrow-right text-[10px]"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project Card 3: Maritime Telemetry -->
+          <div data-project-category="bigdata" class="reveal-card delay-3 interactive-card p-6 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono mb-2">
+                <span class="text-emerald-400 font-semibold">Maritime Fleet</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">345.6k Rows</span>
+              </div>
+              <h3 class="text-xl font-bold text-white">Vessel Fleet Telemetry Anomaly Analytics</h3>
+              <p class="text-slate-300 text-xs mt-2.5 leading-relaxed font-light">
+                Cleaned 345,600 simulated readings across 8 commercial vessels over 30 days, detecting multivariate anomalies and grouping them into 112 reviewable events at 88.3% precision in a simulated fleet study.
+              </p>
+              
+              <div class="grid grid-cols-2 gap-2 mt-4 pt-3 border-t border-white/5 font-mono text-xs">
+                <div>
+                  <span class="text-slate-400 block text-[10px]">GROUPED EVENTS</span>
+                  <span class="text-white font-semibold">112 Reviewable</span>
+                </div>
+                <div>
+                  <span class="text-slate-400 block text-[10px]">PRECISION</span>
+                  <span class="text-emerald-400 font-semibold">88.3% Cluster</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-white/5 flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-400">Time-Series · Clustering</span>
+              <button data-open-project="maritime" class="text-xs font-mono text-sky-400 hover:text-white font-semibold flex items-center gap-1.5 transition-colors">
+                View Case Study <i class="fa-solid fa-arrow-right text-[10px]"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project Card 4: Midstream Audit -->
+          <div data-project-category="bigdata" class="reveal-card delay-4 interactive-card p-6 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono mb-2">
+                <span class="text-amber-400 font-semibold">Midstream Audit</span>
+                <span class="px-2 py-0.5 rounded bg-amber-500/10 text-amber-400 border border-amber-500/20">75.96M BBL</span>
+              </div>
+              <h3 class="text-xl font-bold text-white">Mass-Balance & Telemetry Audit</h3>
+              <p class="text-slate-300 text-xs mt-2.5 leading-relaxed font-light">
+                Linked volume loss (346.45K BBL reported loss), pipeline pressure gradient, and source-node gas concentration at batch level into an automated operations review queue across 75.96M BBL throughput.
+              </p>
+              
+              <div class="grid grid-cols-2 gap-2 mt-4 pt-3 border-t border-white/5 font-mono text-xs">
+                <div>
+                  <span class="text-slate-400 block text-[10px]">THROUGHPUT</span>
+                  <span class="text-white font-semibold">75.96M BBL</span>
+                </div>
+                <div>
+                  <span class="text-slate-400 block text-[10px]">REPORTED LOSS</span>
+                  <span class="text-amber-400 font-semibold">346.45K BBL</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-white/5 flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-400">Pipeline Reconciliation · SQL</span>
+              <button data-open-project="midstream" class="text-xs font-mono text-sky-400 hover:text-white font-semibold flex items-center gap-1.5 transition-colors">
+                View Case Study <i class="fa-solid fa-arrow-right text-[10px]"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project Card 5: Retail Sales Analysis -->
+          <div data-project-category="bi" class="reveal-card delay-5 interactive-card p-6 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono mb-2">
+                <span class="text-sky-400 font-semibold">Commercial Analytics</span>
+                <span class="px-2 py-0.5 rounded bg-sky-500/10 text-sky-400 border border-sky-500/20">9,994 Orders</span>
+              </div>
+              <h3 class="text-xl font-bold text-white">Retail Sales & Margin Degradation</h3>
+              <p class="text-slate-300 text-xs mt-2.5 leading-relaxed font-light">
+                SQL, Python, and Power BI on 9,994 order records. Identified critical inflection point where discount thresholds above 40% triggered a destructive -77% profit margin collapse.
+              </p>
+              
+              <div class="grid grid-cols-2 gap-2 mt-4 pt-3 border-t border-white/5 font-mono text-xs">
+                <div>
+                  <span class="text-slate-400 block text-[10px]">ORDERS ANALYZED</span>
+                  <span class="text-white font-semibold">9,994 Orders</span>
+                </div>
+                <div>
+                  <span class="text-slate-400 block text-[10px]">MARGIN IMPACT</span>
+                  <span class="text-red-400 font-semibold">-77% Margin</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-white/5 flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-400">SQL · Power BI (DAX)</span>
+              <button data-open-project="retailsales" class="text-xs font-mono text-sky-400 hover:text-white font-semibold flex items-center gap-1.5 transition-colors">
+                View Case Study <i class="fa-solid fa-arrow-right text-[10px]"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project Card 6: Web Scraping Pipeline -->
+          <div data-project-category="automation bi" class="reveal-card delay-6 interactive-card p-6 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono mb-2">
+                <span class="text-emerald-400 font-semibold">Automation</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">3 Dashboards</span>
+              </div>
+              <h3 class="text-xl font-bold text-white">Automated Web Scraping & BI Pipeline</h3>
+              <p class="text-slate-300 text-xs mt-2.5 leading-relaxed font-light">
+                Automated multi-source web scraping pipeline harvesting 500+ daily data points into Excel and feeding three executive Power BI dashboards with scheduled refreshes via n8n.
+              </p>
+              
+              <div class="grid grid-cols-2 gap-2 mt-4 pt-3 border-t border-white/5 font-mono text-xs">
+                <div>
+                  <span class="text-slate-400 block text-[10px]">DAILY EXTRACTION</span>
+                  <span class="text-white font-semibold">500+ Points</span>
+                </div>
+                <div>
+                  <span class="text-slate-400 block text-[10px]">ORCHESTRATION</span>
+                  <span class="text-emerald-400 font-semibold">n8n Workflows</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-white/5 flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-400">Python · n8n · Power BI</span>
+              <button data-open-project="webscraping" class="text-xs font-mono text-sky-400 hover:text-white font-semibold flex items-center gap-1.5 transition-colors">
+                View Case Study <i class="fa-solid fa-arrow-right text-[10px]"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project Card 7: Data Tidy (beta) -->
+          <div data-project-category="automation bigdata" class="reveal-card delay-1 interactive-card p-6 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono mb-2">
+                <span class="text-sky-400 font-semibold">Data Quality</span>
+                <span class="px-2 py-0.5 rounded bg-sky-500/10 text-sky-400 border border-sky-500/20">4+ Issue Types</span>
+              </div>
+              <h3 class="text-xl font-bold text-white">Data Tidy (Beta) — Automated Cleaning</h3>
+              <p class="text-slate-300 text-xs mt-2.5 leading-relaxed font-light">
+                Automated validation engine resolving 4+ critical data-quality issue types (type mismatch, missing bounds, outlier spikes, encoding corruptions) with before/after audit reports.
+              </p>
+              
+              <div class="grid grid-cols-2 gap-2 mt-4 pt-3 border-t border-white/5 font-mono text-xs">
+                <div>
+                  <span class="text-slate-400 block text-[10px]">CORRECTION MODES</span>
+                  <span class="text-white font-semibold">4+ Issue Types</span>
+                </div>
+                <div>
+                  <span class="text-slate-400 block text-[10px]">AUDIT OUTPUT</span>
+                  <span class="text-sky-400 font-semibold">Before/After Logs</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-white/5 flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-400">Python · Pandas · QA</span>
+              <button data-open-project="datatidy" class="text-xs font-mono text-sky-400 hover:text-white font-semibold flex items-center gap-1.5 transition-colors">
+                View Case Study <i class="fa-solid fa-arrow-right text-[10px]"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project Card 8: VisoryBI, DevTrust & Cyclosys -->
+          <div data-project-category="bi" class="reveal-card delay-2 interactive-card p-6 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono mb-2">
+                <span class="text-purple-400 font-semibold">Enterprise Systems</span>
+                <span class="px-2 py-0.5 rounded bg-purple-500/10 text-purple-400 border border-purple-500/20">Architecture</span>
+              </div>
+              <h3 class="text-xl font-bold text-white">VisoryBI, DevTrust, Cyclosys & HR</h3>
+              <p class="text-slate-300 text-xs mt-2.5 leading-relaxed font-light">
+                Suite of specialized builds: VisoryBI offline reporting (18+ templates), DevTrust SHA-256 fingerprint audit concept, Cyclosys 100 MW data-centre sustainability model, and a 6-chart workforce dashboard.
+              </p>
+              
+              <div class="grid grid-cols-2 gap-2 mt-4 pt-3 border-t border-white/5 font-mono text-xs">
+                <div>
+                  <span class="text-slate-400 block text-[10px]">PROVENANCE</span>
+                  <span class="text-white font-semibold">SHA-256 Fingerprint</span>
+                </div>
+                <div>
+                  <span class="text-slate-400 block text-[10px]">SUSTAINABILITY</span>
+                  <span class="text-purple-400 font-semibold">100 MW Model</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-white/5 flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-400">Enterprise BI · Cryptography</span>
+              <button data-open-project="specialized" class="text-xs font-mono text-sky-400 hover:text-white font-semibold flex items-center gap-1.5 transition-colors">
+                View Case Study <i class="fa-solid fa-arrow-right text-[10px]"></i>
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 4: PROFESSIONAL EXPERIENCE
+         ========================================================================== -->
+    <section id="experience" class="reveal-section py-20 border-t border-white/5">
+      <div class="container-custom max-w-4xl">
+        
+        <div class="mb-12">
+          <div class="section-badge">
+            Career Trajectory
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">
+            Work Experience
+          </h2>
+          <p class="text-slate-400 mt-2 text-sm font-light">
+            Proven track record moving rapidly from analytical intern to full-time departmental impact.
+          </p>
+        </div>
+
+        <div class="space-y-6">
+          
+          <!-- Experience Item 1: SDL Creative Groups -->
+          <div class="reveal-card delay-1 interactive-card p-6 sm:p-8 space-y-4">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <h3 class="text-2xl font-bold text-white">Data Analyst</h3>
+                <div class="text-sky-400 font-mono text-sm mt-0.5">SDL Creative Groups</div>
+              </div>
+              <div class="text-right">
+                <span class="status-pill text-white border-white/10 bg-white/5 text-xs">
+                  Apr 2026 – Present
+                </span>
+                <div class="text-[11px] font-mono text-emerald-400 mt-1">Full-time Role</div>
+              </div>
+            </div>
+
+            <!-- Promotion Highlight Callout -->
+            <div class="p-3.5 rounded-xl bg-emerald-500/[0.04] border border-emerald-500/20 text-xs font-mono text-emerald-400 flex items-center gap-2.5">
+              <i class="fa-solid fa-arrow-trend-up text-sm"></i>
+              <span>Joined as analyst intern (Mar 2026); moved to full-time within one month based on delivered analytical impact.</span>
+            </div>
+
+            <ul class="space-y-2.5 text-sm text-slate-300 font-light leading-relaxed">
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-400 mt-1 text-xs">•</span>
+                <span>Built Power BI reporting with KPI and drill-through views across HR, sentiment, and e-commerce research.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-400 mt-1 text-xs">•</span>
+                <span>Analyzed sentiment and workforce data to support executive departmental decisions.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-400 mt-1 text-xs">•</span>
+                <span>Created a departmental performance-scoring framework used company-wide for annual review decisions.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-400 mt-1 text-xs">•</span>
+                <span>Automated recurring reporting tasks and ETL ingestion pipelines with <strong class="text-white font-medium">n8n workflows</strong>.</span>
+              </li>
+            </ul>
+
+            <div class="flex flex-wrap gap-2 pt-3 border-t border-white/5 text-xs font-mono text-slate-400">
+              <span class="px-2.5 py-1 rounded bg-white/5">Power BI</span>
+              <span class="px-2.5 py-1 rounded bg-white/5">Python</span>
+              <span class="px-2.5 py-1 rounded bg-white/5">SQL</span>
+              <span class="px-2.5 py-1 rounded bg-white/5">n8n Workflows</span>
+              <span class="px-2.5 py-1 rounded bg-white/5">Workforce Scoring</span>
+            </div>
+          </div>
+
+          <!-- Experience Item 2: E-Soft IT Solutions -->
+          <div class="reveal-card delay-2 interactive-card p-6 sm:p-8 space-y-4">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <h3 class="text-2xl font-bold text-white">Web Development Intern</h3>
+                <div class="text-slate-400 font-mono text-sm mt-0.5">E-Soft IT Solutions</div>
+              </div>
+              <span class="status-pill text-slate-400 border-white/10 bg-white/5 text-xs">
+                2024
+              </span>
+            </div>
+
+            <ul class="space-y-2.5 text-sm text-slate-300 font-light leading-relaxed">
+              <li class="flex items-start gap-2.5">
+                <span class="text-slate-500 mt-1 text-xs">•</span>
+                <span>Built front-end pages and reusable responsive components in HTML and CSS within Agile-style sprint cycles.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-slate-500 mt-1 text-xs">•</span>
+                <span>Participated in sprint standups, component wireframing, and cross-browser visual validation.</span>
+              </li>
+            </ul>
+
+            <div class="flex flex-wrap gap-2 pt-3 border-t border-white/5 text-xs font-mono text-slate-400">
+              <span class="px-2.5 py-1 rounded bg-white/5">HTML5</span>
+              <span class="px-2.5 py-1 rounded bg-white/5">CSS3</span>
+              <span class="px-2.5 py-1 rounded bg-white/5">Agile Sprints</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 5: EDUCATION & GLOBAL MOBILITY
+         ========================================================================== -->
+    <section id="education" class="reveal-section py-20 border-t border-white/5">
+      <div class="container-custom">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          
+          <!-- Education Card -->
+          <div class="reveal-card delay-1 interactive-card p-6 space-y-4">
+            <div class="flex items-center gap-3 pb-3 border-b border-white/5">
+              <div class="w-10 h-10 rounded-xl bg-sky-500/10 border border-sky-500/20 flex items-center justify-center text-sky-400 text-base">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">Education</h3>
+                <span class="text-xs font-mono text-slate-400">Academic Foundation</span>
+              </div>
+            </div>
+
+            <div>
+              <div class="text-base font-bold text-white">B.Tech in Artificial Intelligence & Data Science</div>
+              <div class="text-xs font-mono text-sky-400 mt-1">M.I.E.T. Engineering College</div>
+              <div class="text-xs text-slate-400">Anna University</div>
+            </div>
+
+            <p class="text-xs text-slate-300 font-light leading-relaxed">
+              Academic foundation spanning stochastic signal processing, machine learning theory, high-throughput relational databases, and statistical data validation.
+            </p>
+          </div>
+
+          <!-- Languages Card -->
+          <div class="reveal-card delay-2 interactive-card p-6 space-y-4">
+            <div class="flex items-center gap-3 pb-3 border-b border-white/5">
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 text-base">
+                <i class="fa-solid fa-language"></i>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">Languages</h3>
+                <span class="text-xs font-mono text-slate-400">International Working</span>
+              </div>
+            </div>
+
+            <div class="space-y-2.5 font-mono text-xs">
+              <div class="flex items-center justify-between p-2.5 rounded-lg bg-white/[0.02] border border-white/5">
+                <span class="text-white font-medium">English</span>
+                <span class="text-sky-400">Fluent (Working Language)</span>
+              </div>
+              <div class="flex items-center justify-between p-2.5 rounded-lg bg-white/[0.02] border border-white/5">
+                <span class="text-white font-medium">Tamil</span>
+                <span class="text-emerald-400">Native</span>
+              </div>
+              <div class="flex items-center justify-between p-2.5 rounded-lg bg-white/[0.02] border border-white/5">
+                <span class="text-white font-medium">German</span>
+                <span class="text-amber-400">A1 in Progress</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Relocation & Mobility Card -->
+          <div class="reveal-card delay-3 interactive-card p-6 space-y-4">
+            <div class="flex items-center gap-3 pb-3 border-b border-white/5">
+              <div class="w-10 h-10 rounded-xl bg-sky-500/10 border border-sky-500/20 flex items-center justify-center text-sky-400 text-base">
+                <i class="fa-solid fa-plane-departure"></i>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">Global Relocation</h3>
+                <span class="text-xs font-mono text-slate-400">Target Geographies</span>
+              </div>
+            </div>
+
+            <p class="text-xs text-slate-300 font-light leading-relaxed">
+              Based in Tamil Nadu, India, and actively open for direct international relocation and visa sponsorship for:
+            </p>
+
+            <div class="space-y-2 text-xs font-mono">
+              <div class="p-2.5 rounded-lg bg-white/[0.02] border border-white/5 flex items-center gap-2">
+                <i class="fa-solid fa-location-dot text-sky-400"></i>
+                <span class="text-white font-medium">Germany</span>
+                <span class="text-slate-400 text-[10px] ml-auto">Automotive / Tech Hubs</span>
+              </div>
+              <div class="p-2.5 rounded-lg bg-white/[0.02] border border-white/5 flex items-center gap-2">
+                <i class="fa-solid fa-location-dot text-emerald-400"></i>
+                <span class="text-white font-medium">United Arab Emirates (UAE)</span>
+                <span class="text-slate-400 text-[10px] ml-auto">Dubai / Abu Dhabi</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 6: CONTACT & ACTIONS
+         ========================================================================== -->
+    <section id="contact" class="reveal-section py-24 border-t border-white/5">
+      <div class="container-custom max-w-3xl text-center space-y-8">
+        
+        <div class="section-badge mx-auto">
+          Get in Touch
+        </div>
+
+        <h2 class="text-3xl sm:text-5xl font-bold text-white tracking-tight leading-tight">
+          Let's discuss telemetry, signal validation, and analytics roles.
+        </h2>
+
+        <p class="text-slate-300 text-base max-w-xl mx-auto font-light leading-relaxed">
+          Open for full-time Data Analyst and Validation Engineer positions worldwide, with direct availability for <strong class="text-white font-medium">Germany</strong> and the <strong class="text-white font-medium">UAE</strong>.
+        </p>
+
+        <!-- Direct Channel Pills -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-4">
+          <a href="mailto:hashimcomcod@gmai.com" class="reveal-card delay-1 interactive-card p-4 text-center group">
+            <i class="fa-solid fa-envelope text-sky-400 text-xl mb-2 group-hover:scale-110 transition-transform"></i>
+            <div class="text-[10px] font-mono text-slate-400">EMAIL</div>
+            <div class="text-xs font-mono font-medium text-white group-hover:text-sky-300 truncate mt-1">hashimcomcod@gmai.com</div>
+          </a>
+
+          <a href="tel:+919944404775" class="reveal-card delay-2 interactive-card p-4 text-center group">
+            <i class="fa-solid fa-phone text-emerald-400 text-xl mb-2 group-hover:scale-110 transition-transform"></i>
+            <div class="text-[10px] font-mono text-slate-400">PHONE</div>
+            <div class="text-xs font-mono font-medium text-white group-hover:text-emerald-300 mt-1">+91 99444 04775</div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/mohamed-hashim-dataanalyst/" target="_blank" rel="noopener noreferrer" class="reveal-card delay-3 interactive-card p-4 text-center group">
+            <i class="fa-brands fa-linkedin text-sky-400 text-xl mb-2 group-hover:scale-110 transition-transform"></i>
+            <div class="text-[10px] font-mono text-slate-400">LINKEDIN</div>
+            <div class="text-xs font-mono font-medium text-white group-hover:text-sky-300 mt-1">mohamed-hashim</div>
+          </a>
+
+          <a href="https://github.com/hashimviper" target="_blank" rel="noopener noreferrer" class="reveal-card delay-4 interactive-card p-4 text-center group">
+            <i class="fa-brands fa-github text-white text-xl mb-2 group-hover:scale-110 transition-transform"></i>
+            <div class="text-[10px] font-mono text-slate-400">GITHUB</div>
+            <div class="text-xs font-mono font-medium text-white group-hover:text-slate-300 mt-1">hashimviper</div>
+          </a>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-4">
+          <a href="mailto:hashimcomcod@gmai.com?subject=Data%20Analyst%20Opportunity%20-%20Mohamed%20Hashim" class="btn-solid text-xs py-2.5 px-6">
+            <i class="fa-solid fa-paper-plane mr-2 text-xs"></i> Send Direct Message
+          </a>
+          <button id="open-resume-modal-bottom" onclick="document.getElementById('open-resume-modal').click()" class="btn-outline text-xs py-2.5 px-6">
+            <i class="fa-solid fa-file-lines mr-2 text-xs text-sky-400"></i> View Full Curriculum Vitae
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/5 py-8 relative z-20 text-xs font-mono text-slate-400">
+    <div class="container-custom flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <span class="text-white font-medium">Mohamed Hashim</span> · Data Analyst (Vehicle Telemetry, Signal Validation & Anomaly Analytics)
+      </div>
+      <div>
+        Tamil Nadu, India · Open to relocation: Germany & UAE
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       MODAL 1: PROJECT CASE STUDY DETAIL MODAL
+       ========================================================================== -->
+  <div id="project-modal" class="modal-overlay">
+    <div class="modal-box p-6 sm:p-8 space-y-6">
+      
+      <div class="flex items-center justify-between pb-4 border-b border-white/10">
+        <div>
+          <span id="modal-project-cat" class="text-xs font-mono text-sky-400 uppercase tracking-wider">
+            Category
+          </span>
+          <h3 id="modal-project-title" class="text-xl font-bold text-white tracking-tight mt-1">
+            Project Title
+          </h3>
+        </div>
+        <button id="close-project-modal" class="p-2 text-slate-400 hover:text-white text-lg">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Metrics Grid -->
+      <div id="modal-project-metrics" class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <!-- Injected via main.js -->
+      </div>
+
+      <!-- Overview -->
+      <div>
+        <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400 font-semibold mb-2">
+          Technical Overview
+        </h4>
+        <p id="modal-project-overview" class="text-xs text-slate-300 leading-relaxed font-light">
+          Overview text...
+        </p>
+      </div>
+
+      <!-- Architecture & Highlights -->
+      <div>
+        <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400 font-semibold mb-2">
+          Methodology & Key Highlights
+        </h4>
+        <ul id="modal-project-highlights" class="space-y-2">
+          <!-- Injected via main.js -->
+        </ul>
+      </div>
+
+      <!-- Stack -->
+      <div class="pt-4 border-t border-white/10">
+        <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400 font-semibold mb-2">
+          Engineering & Analytics Stack
+        </h4>
+        <div id="modal-project-stack" class="flex flex-wrap gap-2">
+          <!-- Injected via main.js -->
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL 2: FULL CURRICULUM VITAE MODAL
+       ========================================================================== -->
+  <div id="resume-modal" class="modal-overlay">
+    <div class="modal-box p-6 sm:p-8 space-y-6">
+      
+      <div class="flex items-center justify-between pb-4 border-b border-white/10">
+        <div>
+          <h3 class="text-lg font-bold text-white tracking-tight">Mohamed Hashim — Curriculum Vitae</h3>
+          <p class="text-xs font-mono text-sky-400 mt-0.5">Data Analyst — Vehicle Telemetry, Signal Validation & Anomaly Analytics</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button onclick="window.print()" class="btn-outline text-xs py-1.5 px-3">
+            <i class="fa-solid fa-print mr-1"></i> Print / PDF
+          </button>
+          <button id="close-resume-modal" class="p-2 text-slate-400 hover:text-white text-base">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- CV Text Content -->
+      <div class="space-y-6 text-sm text-slate-300 font-sans leading-relaxed max-h-[68vh] overflow-y-auto pr-2 font-light">
+        
+        <div class="p-3.5 rounded-xl bg-white/[0.02] border border-white/5 font-mono text-xs space-y-1">
+          <div><strong class="text-white font-medium">Location:</strong> Tamil Nadu, India · Open to relocation: Germany & UAE</div>
+          <div><strong class="text-white font-medium">Email:</strong> hashimcomcod@gmai.com · <strong class="text-white font-medium">Phone:</strong> +91 99444 04775</div>
+          <div><strong class="text-white font-medium">LinkedIn:</strong> https://www.linkedin.com/in/mohamed-hashim-dataanalyst/ · <strong class="text-white font-medium">GitHub:</strong> https://github.com/hashimviper</div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-mono uppercase tracking-wider text-white font-semibold mb-2 border-b border-white/5 pb-1">Profile</h4>
+          <p>
+            Full-time Data Analyst who builds the validation layer, not just the dashboard: virtual CAN telemetry at 200 Hz with injected sensor faults, a 345,600-reading anomaly pipeline, and a 12-climate × 11-surface test-screening concept. B.Tech in AI & Data Science. Working language English; German A1 in progress.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-mono uppercase tracking-wider text-white font-semibold mb-2 border-b border-white/5 pb-1">Engineering & Analytics Snapshot</h4>
+          <ul class="space-y-1 list-disc list-inside text-xs font-mono text-slate-400">
+            <li><strong class="text-slate-200">Telemetry & signals:</strong> virtual CAN, 200 Hz sampling, signal filtering, sensor-fault injection, debounced failover state machines</li>
+            <li><strong class="text-slate-200">Validation:</strong> scenario-matrix test design, automated test suites, before/after validation reporting, anomaly-to-event grouping</li>
+            <li><strong class="text-slate-200">Analytics:</strong> Python, SQL, Power BI, Excel, KPI and drill-through reporting</li>
+            <li><strong class="text-slate-200">Automation:</strong> n8n workflows, repeatable scraping and data-cleaning pipelines</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-mono uppercase tracking-wider text-white font-semibold mb-2 border-b border-white/5 pb-1">Experience</h4>
+          
+          <div class="space-y-4">
+            <div>
+              <div class="flex justify-between font-medium text-white">
+                <span>Data Analyst — SDL Creative Groups</span>
+                <span class="font-mono text-xs text-sky-400">Apr 2026 – Present</span>
+              </div>
+              <div class="text-xs text-emerald-400 font-mono mb-2">Joined as analyst intern (Mar 2026); moved to full-time within one month</div>
+              <ul class="space-y-1 list-disc list-inside text-xs text-slate-400">
+                <li>Built Power BI reporting with KPI and drill-through views across HR, sentiment and e-commerce research.</li>
+                <li>Analyzed sentiment and workforce data to support departmental decisions.</li>
+                <li>Created a departmental performance-scoring framework used for annual review decisions.</li>
+                <li>Automated recurring reporting tasks with n8n workflows.</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="flex justify-between font-medium text-white">
+                <span>Web Development Intern — E-Soft IT Solutions</span>
+                <span class="font-mono text-xs text-slate-500">2024</span>
+              </div>
+              <p class="text-xs mt-1 text-slate-400">Built front-end pages in HTML and CSS within Agile-style sprint cycles.</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-mono uppercase tracking-wider text-white font-semibold mb-2 border-b border-white/5 pb-1">Selected Projects (Simulation / Concept Work)</h4>
+          <ul class="space-y-2 text-xs text-slate-400">
+            <li><strong class="text-slate-200">ApexBrake-Sim — Dual-Sensor Brake Simulation:</strong> Simulated two brake sensors at 200 Hz with virtual CAN telemetry, injected sensor faults and signal filtering. Implemented a debounced failover state machine; worst reported fault detection 55 ms.</li>
+            <li><strong class="text-slate-200">AutoCore — Pre-Prototype Vehicle Validation Concept:</strong> Designed a screening workflow across 12 climate regions and 11 road surfaces, with 257 automated tests reported.</li>
+            <li><strong class="text-slate-200">Maritime Vessel Telemetry Analytics:</strong> Cleaned 345,600 simulated readings (8 vessels, 30 days), detected anomalies and grouped them into 112 reviewable events at 88.3% precision in a simulated fleet study.</li>
+            <li><strong class="text-slate-200">Midstream Mass-Balance & Telemetry Audit:</strong> Linked volume loss, pipeline pressure, emissions and source-node concentration at batch level (75.96M BBL throughput, 346.45K BBL reported loss) into an operations review queue.</li>
+            <li><strong class="text-slate-200">Additional Builds:</strong> Retail Sales Performance Analysis (9,994 orders, -77% margin above 40% discount); Web Scraping & Analysis Pipeline (500+ data points into Excel & 3 Power BI dashboards); Data Tidy (beta); VisoryBI / DevTrustProtocol / Cyclosys / HR Analytics Dashboard.</li>
+          </ul>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 border-t border-white/5">
+          <div>
+            <h5 class="text-white text-xs font-semibold mb-1">Education</h5>
+            <div class="text-xs">B.Tech, Artificial Intelligence & Data Science</div>
+            <div class="text-xs text-slate-500">M.I.E.T. Engineering College · Anna University</div>
+          </div>
+          <div>
+            <h5 class="text-white text-xs font-semibold mb-1">Languages</h5>
+            <div class="text-xs">English (fluent, working language) · Tamil (native) · German (A1, in progress)</div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container"></div>
+
+  <!-- Core JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>

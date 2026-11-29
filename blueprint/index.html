@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohamed Hashim — Data Analyst | Vehicle Telemetry & Signal Validation</title>
+  
+  <meta name="description" content="Technical Engineering Portfolio of Mohamed Hashim — Data Analyst specializing in Vehicle Telemetry, Signal Validation, Virtual CAN (200 Hz), and Anomaly Analytics. Tailored for Automotive R&D in Germany.">
+  <meta name="author" content="Mohamed Hashim">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            blueprint: {
+              page: '#F8FAFC',
+              card: '#F1F5F9',
+              blue: '#1E3A8A',
+              teal: '#0F766E',
+              amber: '#B45309',
+              slate: '#0F172A',
+              muted: '#475569',
+              border: '#CBD5E1'
+            }
+          },
+          fontFamily: {
+            sans: ['"IBM Plex Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', '"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Bauhaus / Engineering Blueprint Stylesheet -->
+  <link rel="stylesheet" href="../css/blueprint.css">
+</head>
+<body class="bg-[#F8FAFC] text-[#0F172A] antialiased selection:bg-[#1E3A8A] selection:text-white">
+
+  <!-- Scroll Progress Bar -->
+  <div id="blueprint-progress-bar"></div>
+
+  <!-- SITE HEADER (BAUHAUS ENGINEERING BLUEPRINT) -->
+  <header class="blueprint-header">
+    <div class="container-blueprint header-blueprint-inner">
+      <a href="#hero" class="blueprint-brand">
+        <div class="blueprint-logo-box">
+          MH
+        </div>
+        <div>
+          <div class="text-sm font-bold text-[#0F172A] tracking-tight">
+            Mohamed Hashim
+          </div>
+          <div class="text-[11px] font-mono text-[#475569]">
+            Data Analyst · Telemetry & Signal Validation
+          </div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-1 font-mono text-xs">
+        <a href="#hero" class="nav-link-blueprint">01. Overview</a>
+        <a href="#case-studies" class="nav-link-blueprint">02. Featured Case Studies</a>
+        <a href="#archive" class="nav-link-blueprint">03. Project Archive</a>
+        <a href="#experience" class="nav-link-blueprint">04. Experience</a>
+        <a href="#compliance" class="nav-link-blueprint">05. Impressum</a>
+      </nav>
+
+      <!-- Language & Action Controls -->
+      <div class="flex items-center gap-3">
+        <!-- Interactive EN | DE Toggle -->
+        <button id="blueprint-lang-toggle" class="lang-toggle-btn" title="Toggle English / Deutsch">
+          <span class="lang-option active" data-lang="en">EN</span>
+          <span class="lang-option" data-lang="de">DE</span>
+        </button>
+
+        <!-- Direct CV Download -->
+        <a href="../assets/Mohamed_Hashim_CV.pdf" download="Mohamed_Hashim_CV.pdf" class="btn-blueprint-secondary text-xs py-1.5 px-3 hidden sm:inline-flex" title="Download CV as PDF">
+          <i class="fa-solid fa-file-pdf text-blueprint-blue"></i>
+          <span>CV (PDF)</span>
+        </a>
+
+        <!-- Switch to Dark Edition Link -->
+        <a href="../index.html" class="text-xs font-mono text-slate-500 hover:text-slate-900 border border-slate-300 rounded px-2 py-1 hidden lg:inline-block" title="Switch to Dark Edition">
+          Dark Mode ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN WRAPPER -->
+  <main class="relative pt-24 pb-28">
+
+    <!-- ==========================================================================
+         SECTION 1: HERO & VERIFIED PROOF METRICS
+         ========================================================================== -->
+    <section id="hero" class="reveal-blueprint-section min-h-[85vh] flex items-center justify-center py-16 border-b border-[#E2E8F0]">
+      <div class="container-blueprint">
+        
+        <!-- Target Role & Relocation Pill Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-8 pb-4 border-b border-[#CBD5E1]">
+          <div class="flex items-center gap-2">
+            <span class="technical-pill teal">
+              <span class="status-dot-blueprint teal"></span> Telemetry Validation · 200 Hz Ingestion
+            </span>
+            <span class="technical-pill blue hidden sm:inline-flex">
+              Worst Failover Latency ≤ 55 ms
+            </span>
+          </div>
+
+          <div class="flex items-center gap-2 text-xs font-mono text-[#0F766E] font-semibold">
+            <i class="fa-solid fa-location-dot"></i>
+            <span data-lang-key="relocationStatus">Open to relocation: Germany (German A1 in progress)</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          
+          <!-- Hero Narrative (7 Cols) -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="technical-pill blue" data-lang-key="heroBadge">
+              DATA ANALYST · VEHICLE TELEMETRY & SIGNAL VALIDATION
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-[#0F172A] leading-[1.12]" data-lang-key="heroHeadline">
+              I build the <span class="text-blueprint-blue font-bold">validation layer</span>, not just the dashboard.
+            </h1>
+
+            <p class="text-[#475569] text-base sm:text-lg leading-relaxed font-light max-w-2xl" data-lang-key="heroSummary">
+              Full-time Data Analyst focused on physical-world telemetry and robust data validation: from virtual CAN telemetry at 200 Hz with injected sensor faults to a 345,600-reading anomaly pipeline and a 12-climate × 11-surface pre-prototype screening concept. Targeted for Automotive R&D & Telemetry roles in Germany.
+            </p>
+
+            <!-- 4 Core Pillars Overview -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+              <div class="p-3.5 rounded bg-white border border-[#CBD5E1]">
+                <div class="text-xs font-bold text-[#0F172A] font-mono flex items-center gap-1.5">
+                  <span class="text-blueprint-blue">01.</span> <span data-lang-key="role1">Telemetry & Signals</span>
+                </div>
+                <div class="text-[11px] text-[#475569] mt-1" data-lang-key="role1Desc">
+                  Virtual CAN, 200 Hz sampling, signal filtering, debounced failover state machines
+                </div>
+              </div>
+              <div class="p-3.5 rounded bg-white border border-[#CBD5E1]">
+                <div class="text-xs font-bold text-[#0F172A] font-mono flex items-center gap-1.5">
+                  <span class="text-blueprint-blue">02.</span> <span data-lang-key="role2">Validation & Matrix</span>
+                </div>
+                <div class="text-[11px] text-[#475569] mt-1" data-lang-key="role2Desc">
+                  Scenario-matrix test design, 257 automated tests, anomaly-to-event clustering
+                </div>
+              </div>
+              <div class="p-3.5 rounded bg-white border border-[#CBD5E1]">
+                <div class="text-xs font-bold text-[#0F172A] font-mono flex items-center gap-1.5">
+                  <span class="text-blueprint-blue">03.</span> <span data-lang-key="role3">Analytics & SQL</span>
+                </div>
+                <div class="text-[11px] text-[#475569] mt-1" data-lang-key="role3Desc">
+                  Python, SQL, Power BI, Excel, KPI and departmental performance scoring
+                </div>
+              </div>
+              <div class="p-3.5 rounded bg-white border border-[#CBD5E1]">
+                <div class="text-xs font-bold text-[#0F172A] font-mono flex items-center gap-1.5">
+                  <span class="text-blueprint-blue">04.</span> <span data-lang-key="role4">Automation & Pipelines</span>
+                </div>
+                <div class="text-[11px] text-[#475569] mt-1" data-lang-key="role4Desc">
+                  n8n workflows, repeatable scraping and data-cleaning pipelines
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Controls -->
+            <div class="flex flex-wrap items-center gap-3.5 pt-4">
+              <a href="#case-studies" class="btn-blueprint-primary" data-lang-key="btnCaseStudies">
+                View Featured Case Studies <i class="fa-solid fa-arrow-down text-xs ml-1"></i>
+              </a>
+              <a href="../assets/Mohamed_Hashim_CV.pdf" download="Mohamed_Hashim_CV.pdf" class="btn-blueprint-secondary" data-lang-key="btnDownloadCV">
+                <i class="fa-solid fa-download text-blueprint-blue"></i> Download CV (PDF)
+              </a>
+              <a href="#contact" class="btn-blueprint-secondary" data-lang-key="btnContact">
+                Contact Directly
+              </a>
+            </div>
+
+            <!-- Direct Contact Links -->
+            <div class="pt-4 border-t border-[#CBD5E1] flex flex-wrap items-center gap-4 text-xs font-mono text-[#475569]">
+              <button data-blueprint-copy="hashimcomcod@gmai.com" class="hover:text-[#1E3A8A] flex items-center gap-1" title="Copy Email">
+                <i class="fa-regular fa-copy text-blueprint-blue"></i> hashimcomcod@gmai.com
+              </button>
+              <span>·</span>
+              <button data-blueprint-copy="+91 99444 04775" class="hover:text-[#1E3A8A] flex items-center gap-1" title="Copy Phone">
+                <i class="fa-solid fa-phone text-blueprint-teal"></i> +91 99444 04775
+              </button>
+              <span>·</span>
+              <a href="https://github.com/hashimviper" target="_blank" rel="noopener noreferrer" class="hover:text-[#1E3A8A] flex items-center gap-1">
+                <i class="fa-brands fa-github text-[#0F172A]"></i> GitHub
+              </a>
+              <span>·</span>
+              <a href="https://www.linkedin.com/in/mohamed-hashim-dataanalyst/" target="_blank" rel="noopener noreferrer" class="hover:text-[#1E3A8A] flex items-center gap-1">
+                <i class="fa-brands fa-linkedin text-blueprint-blue"></i> LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Verified Proof Metrics Grid (5 Cols) -->
+          <div class="lg:col-span-5 space-y-4">
+            <div class="blueprint-card p-6 border-l-4 border-l-[#1E3A8A]">
+              <div class="flex items-center justify-between pb-3 border-b border-[#CBD5E1] mb-4">
+                <span class="text-xs font-mono font-bold text-[#0F172A] tracking-wider uppercase">Verified Proof Metrics</span>
+                <span class="text-xs font-mono text-blueprint-teal font-semibold">AUTOMOTIVE R&D</span>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3.5">
+                <!-- Metric 1 -->
+                <div class="p-4 rounded bg-white border border-[#CBD5E1]">
+                  <div class="text-[10px] font-mono text-[#64748B] uppercase">Abtastfrequenz</div>
+                  <div class="text-3xl font-bold font-mono text-[#0F172A] mt-1" data-blueprint-count="200" data-count-suffix=" Hz">0 Hz</div>
+                  <div class="text-[11px] text-[#475569] mt-0.5">Virtual CAN 5ms Step</div>
+                </div>
+
+                <!-- Metric 2 -->
+                <div class="p-4 rounded bg-white border border-[#CBD5E1]">
+                  <div class="text-[10px] font-mono text-[#64748B] uppercase">Worst-Case Latenz</div>
+                  <div class="text-3xl font-bold font-mono text-blueprint-teal mt-1" data-blueprint-count="55" data-count-prefix="≤ " data-count-suffix=" ms">0 ms</div>
+                  <div class="text-[11px] text-[#475569] mt-0.5">Debounced Failover Lock</div>
+                </div>
+
+                <!-- Metric 3 -->
+                <div class="p-4 rounded bg-white border border-[#CBD5E1]">
+                  <div class="text-[10px] font-mono text-[#64748B] uppercase">Telemetriedaten</div>
+                  <div class="text-3xl font-bold font-mono text-blueprint-blue mt-1" data-blueprint-count="345600">0</div>
+                  <div class="text-[11px] text-[#475569] mt-0.5">88.3% Cluster-Präzision</div>
+                </div>
+
+                <!-- Metric 4 -->
+                <div class="p-4 rounded bg-white border border-[#CBD5E1]">
+                  <div class="text-[10px] font-mono text-[#64748B] uppercase">Automatisierte Tests</div>
+                  <div class="text-3xl font-bold font-mono text-[#0F172A] mt-1" data-blueprint-count="257">0</div>
+                  <div class="text-[11px] text-[#475569] mt-0.5">132 Umgebungs-Regime</div>
+                </div>
+              </div>
+
+              <!-- Automotive Readiness Box -->
+              <div class="mt-4 p-3.5 rounded bg-[#EFF6FF] border border-[#BFDBFE] text-xs font-mono text-[#1E3A8A]">
+                <div class="font-bold mb-0.5"><i class="fa-solid fa-check-circle mr-1 text-blueprint-teal"></i> Germany Work Readiness</div>
+                <div>English (fluent working language) · German A1 in progress · B.Tech in Artificial Intelligence & Data Science</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 2: FEATURED CASE STUDIES (TOP 4 AUTOMOTIVE R&D BUILDS)
+         Structured as: Problem -> Architecture -> Verified Impact
+         ========================================================================== -->
+    <section id="case-studies" class="reveal-blueprint-section py-20 border-b border-[#E2E8F0]">
+      <div class="container-blueprint">
+        
+        <div class="max-w-3xl mb-12">
+          <div class="technical-pill blue mb-2">
+            Automotive R&D & Telemetry Case Studies
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-bold text-[#0F172A] tracking-tight">
+            Featured Engineering Case Studies
+          </h2>
+          <p class="text-[#475569] mt-2 text-sm leading-relaxed">
+            Technical systems engineered with verifiable data validation layers, structured using strict <strong>Problem $\to$ Architecture $\to$ Verified Impact</strong> methodology.
+          </p>
+        </div>
+
+        <div class="space-y-8">
+          
+          <!-- CASE STUDY 1: ApexBrake-Sim -->
+          <div class="reveal-blueprint-card delay-1 blueprint-card p-6 sm:p-8 border-l-4 border-l-[#1E3A8A]">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[#CBD5E1]">
+              <div>
+                <span class="text-xs font-mono font-semibold text-blueprint-blue uppercase tracking-wider">Case Study 01 · Drive-By-Wire Telemetry</span>
+                <h3 class="text-2xl font-bold text-[#0F172A] mt-0.5">ApexBrake-Sim — Dual-Sensor Brake Simulation & Debounced Failover</h3>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="technical-pill teal">200 Hz Sampling</span>
+                <span class="technical-pill blue">≤ 55ms Latency</span>
+              </div>
+            </div>
+
+            <!-- Problem -> Architecture -> Impact Columns -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 pt-6">
+              
+              <!-- Problem -->
+              <div class="space-y-2">
+                <div class="text-xs font-mono font-bold text-[#0F172A] uppercase flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-red-600"></span> 1. Problem Definition
+                </div>
+                <p class="text-xs text-[#475569] leading-relaxed">
+                  Pedal position potentiometer drift, harness EMI flutter, or stuck-at sensor faults can cause uncommanded braking transients or loss of deceleration control in drive-by-wire vehicles without rapid and debounced redundancy management.
+                </p>
+              </div>
+
+              <!-- Architecture / Flow -->
+              <div class="space-y-2">
+                <div class="text-xs font-mono font-bold text-[#0F172A] uppercase flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-blueprint-blue"></span> 2. Architecture & Data Flow
+                </div>
+                <div class="space-y-2">
+                  <div class="flow-diagram-block">
+                    <span class="text-blueprint-blue font-bold">Ingestion:</span> Dual potentiometers @ 200 Hz (5ms) packaged into CAN frames (0x1A4 & 0x1A5).
+                  </div>
+                  <div class="flow-diagram-block">
+                    <span class="text-blueprint-blue font-bold">Fault Injection:</span> +38% offset drift, high-freq noise, 78.5% freeze, 0V dropout.
+                  </div>
+                  <div class="flow-diagram-block">
+                    <span class="text-blueprint-blue font-bold">State Machine:</span> EMA filter + 9-cycle debounced failover to secondary sensor.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Verified Impact -->
+              <div class="space-y-2">
+                <div class="text-xs font-mono font-bold text-[#0F172A] uppercase flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-blueprint-teal"></span> 3. Verified Impact
+                </div>
+                <ul class="space-y-2 text-xs text-[#475569]">
+                  <li class="flex items-start gap-2">
+                    <span class="text-blueprint-teal font-bold">✓</span>
+                    <span>Worst-case fault detection benchmarked at <strong>≤ 55 ms</strong>, preventing uncommanded braking spikes.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blueprint-teal font-bold">✓</span>
+                    <span>Zero false-positive failover trips recorded during transient mechanical vibration spikes.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blueprint-teal font-bold">✓</span>
+                    <span>Virtual CAN frame acceptance integrity verified at <strong>&gt; 99.8%</strong>.</span>
+                  </li>
+                </ul>
+              </div>
+
+            </div>
+
+            <!-- Bottom Meta & Drilldown Trigger -->
+            <div class="pt-6 mt-6 border-t border-[#CBD5E1] flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2 py-0.5 rounded bg-white border border-[#CBD5E1] text-[#0F172A]">Python</span>
+                <span class="px-2 py-0.5 rounded bg-white border border-[#CBD5E1] text-[#0F172A]">Virtual CAN Bus</span>
+                <span class="px-2 py-0.5 rounded bg-white border border-[#CBD5E1] text-[#0F172A]">Signal Filtering (EMA)</span>
+                <span class="px-2 py-0.5 rounded bg-white border border-[#CBD5E1] text-[#0F172A]">State Machines</span>
+              </div>
+              <button data-open-case="apexbrake" class="btn-blueprint-secondary text-xs py-1 px-3">
+                Inspect System Architecture <i class="fa-solid fa-arrow-right text-[10px] ml-1"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- CASE STUDY 2: AutoCore -->
+          <div class="reveal-blueprint-card delay-2 blueprint-card p-6 sm:p-8 border-l-4 border-l-[#0F766E]">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[#CBD5E1]">
+              <div>
+                <span class="text-xs font-mono font-semibold text-blueprint-teal uppercase tracking-wider">Case Study 02 · Pre-Prototype Validation</span>
+                <h3 class="text-2xl font-bold text-[#0F172A] mt-0.5">AutoCore — Pre-Prototype Vehicle Validation Concept</h3>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="technical-pill teal">257 Automated Tests</span>
+                <span class="technical-pill blue">132 Regimes</span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 pt-6">
+              
+              <div class="space-y-2">
+                <div class="text-xs font-mono font-bold text-[#0F172A] uppercase flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-red-600"></span> 1. Problem Definition
+                </div>
+                <p class="text-xs text-[#475569] leading-relaxed">
+                  Physical track validation across diverse global climates and surface friction regimes is cost-prohibitive and slow during early development, allowing thermal sensor drift and split-μ stability edge cases to slip into prototype hardware builds.
+                </p>
+              </div>
+
+              <div class="space-y-2">
+                <div class="text-xs font-mono font-bold text-[#0F172A] uppercase flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-blueprint-blue"></span> 2. Architecture & Data Flow
+                </div>
+                <div class="space-y-2">
+                  <div class="flow-diagram-block">
+                    <span class="text-blueprint-blue font-bold">Matrix Architecture:</span> 12 climate regions (-40°C to +52°C) × 11 surfaces (μ 0.12 to 0.95).
+                  </div>
+                  <div class="flow-diagram-block">
+                    <span class="text-blueprint-blue font-bold">Automated Test Suites:</span> ABS pressure modulation latency, thermal drift, yaw divergence.
+                  </div>
+                  <div class="flow-diagram-block">
+                    <span class="text-blueprint-blue font-bold">Screening Engine:</span> Automated pass/fail stress scoring and before/after reporting.
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-2">
+                <div class="text-xs font-mono font-bold text-[#0F172A] uppercase flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-blueprint-teal"></span> 3. Verified Impact
+                </div>
+                <ul class="space-y-2 text-xs text-[#475569]">
+                  <li class="flex items-start gap-2">
+                    <span class="text-blueprint-teal font-bold">✓</span>
+                    <span>Reported <strong>257 automated validation suites</strong>, catching boundary sensor drift before prototype release.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blueprint-teal font-bold">✓</span>
+                    <span>Covered 132 operational regimes, isolating critical cold-extreme and split-μ friction hazards.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blueprint-teal font-bold">✓</span>
+                    <span>Standardized cross-functional validation reporting for engineering review cycles.</span>
+                  </li>
+                </ul>
+              </div>
+
+            </div>
+
+            <div class="pt-6 mt-6 border-t border-[#CBD5E1] flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2 py-0.5 rounded bg-white border border-[#CBD5E1] text-[#0F172A]">Scenario Matrix Design</span>
+                <span class="px-2 py-0.5 rounded bg-white border border-[#CBD5E1] text-[#0F172A]">Python</span>
+                <span class="px-2 py-0.5 rounded bg-white border border-[#CBD5E1] text-[#0F172A]">Stress QA</span>
+                <span class="px-2 py-0.5 rounded bg-white border border-[#CBD5E1] text-[#0F172A]">Automated Testing</span>
+              </div>
+              <button data-open-case="autocore" class="btn-blueprint-secondary text-xs py-1 px-3">
+                Inspect System Architecture <i class="fa-solid fa-arrow-right text-[10px] ml-1"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- CASE STUDY 3: Maritime Fleet Telemetry -->
+          <div class="reveal-blueprint-card delay-3 blueprint-card p-6 sm:p-8 border-l-4 border-l-[#1E3A8A]">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[#CBD5E1]">
+              <div>
+                <span class="text-xs font-mono font-semibold text-blueprint-blue uppercase tracking-wider">Case Study 03 · Fleet Anomaly Analytics</span>
+                <h3 class="text-2xl font-bold text-[#0F172A] mt-0.5">Maritime Fleet Telemetry Analytics & Anomaly Clustering</h3>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="technical-pill blue">345,600 Readings</span>
+                <span class="technical-pill teal">88.3% Precision</span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 pt-6">
+              
+              <div class="space-y-2">
+                <div class="text-xs font-mono font-bold text-[#0F172A] uppercase flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-red-600"></span> 1. Problem Definition
+                </div>
+                <p class="text-xs text-[#475569] leading-relaxed">
+                  High-volume vessel telemetry suffers from packet dropouts, sensor drift, and alarm fatigue, burying critical engine thermal surges and shaft degradation under hundreds of thousands of uncurated rows.
+                </p>
+              </div>
+
+              <div class="space-y-2">
+                <div class="text-xs font-mono font-bold text-[#0F172A] uppercase flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-blueprint-blue"></span> 2. Architecture & Data Flow
+                </div>
+                <div class="space-y-2">
+                  <div class="flow-diagram-block">
+                    <span class="text-blueprint-blue font-bold">Ingestion:</span> 345,600 readings across 8 vessels over a 30-day operating window.
+                  </div>
+                  <div class="flow-diagram-block">
+                    <span class="text-blueprint-blue font-bold">Normalization:</span> Rolling 3-sigma confidence bounds and temporal imputation.
+                  </div>
+                  <div class="flow-diagram-block">
+                    <span class="text-blueprint-blue font-bold">Clustering:</span> Multivariate grouping into 112 reviewable maintenance events.
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-2">
+                <div class="text-xs font-mono font-bold text-[#0F172A] uppercase flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-blueprint-teal"></span> 3. Verified Impact
+                </div>
+                <ul class="space-y-2 text-xs text-[#475569]">
+                  <li class="flex items-start gap-2">
+                    <span class="text-blueprint-teal font-bold">✓</span>
+                    <span>Clustered raw telemetry into <strong>112 actionable maintenance events</strong> at <strong>88.3% precision</strong>.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blueprint-teal font-bold">✓</span>
+                    <span>Reduced manual telemetry inspection volume by <strong>&gt; 99%</strong> for fleet engineering teams.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blueprint-teal font-bold">✓</span>
+                    <span>Isolated turbo exhaust spikes and shaft viscosity drops before physical component failure.</span>
+                  </li>
+                </ul>
+              </div>
+
+            </div>
+
+            <div class="pt-6 mt-6 border-t border-[#CBD5E1] flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2 py-0.5 rounded bg-white border border-[#CBD5E1] text-[#0F172A]">Python</span>
+                <span class="px-2 py-0.5 rounded bg-white border border-[#CBD5E1] text-[#0F172A]">Pandas / NumPy</span>
+                <span class="px-2 py-0.5 rounded bg-white border border-[#CBD5E1] text-[#0F172A]">Multivariate Clustering</span>
+                <span class="px-2 py-0.5 rounded bg-white border border-[#CBD5E1] text-[#0F172A]">Fleet Telemetry</span>
+              </div>
+              <button data-open-case="maritime" class="btn-blueprint-secondary text-xs py-1 px-3">
+                Inspect System Architecture <i class="fa-solid fa-arrow-right text-[10px] ml-1"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- CASE STUDY 4: Midstream Audit -->
+          <div class="reveal-blueprint-card delay-4 blueprint-card p-6 sm:p-8 border-l-4 border-l-[#B45309]">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[#CBD5E1]">
+              <div>
+                <span class="text-xs font-mono font-semibold text-blueprint-amber uppercase tracking-wider">Case Study 04 · Industrial Telemetry Reconciliation</span>
+                <h3 class="text-2xl font-bold text-[#0F172A] mt-0.5">Midstream Mass-Balance & Telemetry Audit</h3>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="technical-pill amber">75.96M BBL Volume</span>
+                <span class="technical-pill blue">Automated Queue</span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 pt-6">
+              
+              <div class="space-y-2">
+                <div class="text-xs font-mono font-bold text-[#0F172A] uppercase flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-red-600"></span> 1. Problem Definition
+                </div>
+                <p class="text-xs text-[#475569] leading-relaxed">
+                  Volume discrepancies in high-throughput pipelines can indicate hazardous leaks or metering drift; manual spreadsheet audits are too slow to isolate pipeline pressure drops and fugitive emissions.
+                </p>
+              </div>
+
+              <div class="space-y-2">
+                <div class="text-xs font-mono font-bold text-[#0F172A] uppercase flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-blueprint-blue"></span> 2. Architecture & Data Flow
+                </div>
+                <div class="space-y-2">
+                  <div class="flow-diagram-block">
+                    <span class="text-blueprint-blue font-bold">Telemetry Link:</span> Volume loss, pipeline pressure gradient (ΔP), and methane sensor hubs.
+                  </div>
+                  <div class="flow-diagram-block">
+                    <span class="text-blueprint-blue font-bold">Audit Logic:</span> Batch-level statistical mass balance across 75.96M BBL throughput.
+                  </div>
+                  <div class="flow-diagram-block">
+                    <span class="text-blueprint-blue font-bold">Operations Queue:</span> Automated dispatch of discrepancy tickets exceeding 2-sigma.
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-2">
+                <div class="text-xs font-mono font-bold text-[#0F172A] uppercase flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-blueprint-teal"></span> 3. Verified Impact
+                </div>
+                <ul class="space-y-2 text-xs text-[#475569]">
+                  <li class="flex items-start gap-2">
+                    <span class="text-blueprint-teal font-bold">✓</span>
+                    <span>Audited <strong>75.96M BBL throughput</strong>, reconciling 346.45K BBL loss at batch granularity.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blueprint-teal font-bold">✓</span>
+                    <span>Correlated pressure drops directly with methane emission spikes to narrow physical inspection zones.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blueprint-teal font-bold">✓</span>
+                    <span>Eliminated manual reconciliation lag with automated ticket creation.</span>
+                  </li>
+                </ul>
+              </div>
+
+            </div>
+
+            <div class="pt-6 mt-6 border-t border-[#CBD5E1] flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2 py-0.5 rounded bg-white border border-[#CBD5E1] text-[#0F172A]">SQL</span>
+                <span class="px-2 py-0.5 rounded bg-white border border-[#CBD5E1] text-[#0F172A]">Python</span>
+                <span class="px-2 py-0.5 rounded bg-white border border-[#CBD5E1] text-[#0F172A]">Mass-Balance Audit</span>
+                <span class="px-2 py-0.5 rounded bg-white border border-[#CBD5E1] text-[#0F172A]">Operations Queue</span>
+              </div>
+              <button data-open-case="midstream" class="btn-blueprint-secondary text-xs py-1 px-3">
+                Inspect System Architecture <i class="fa-solid fa-arrow-right text-[10px] ml-1"></i>
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 3: REMAINING PROJECTS ARCHIVE
+         Compact Secondary Index with Category Filters
+         ========================================================================== -->
+    <section id="archive" class="reveal-blueprint-section py-20 border-b border-[#E2E8F0]">
+      <div class="container-blueprint">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+          <div>
+            <div class="technical-pill blue mb-2">
+              Project Archive & Technical Builds
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-bold text-[#0F172A] tracking-tight">
+              Remaining Technical Builds Index
+            </h2>
+            <p class="text-[#475569] text-xs max-w-xl mt-1">
+              Secondary analytics pipelines, enterprise business intelligence suites, and automated data quality tools.
+            </p>
+          </div>
+
+          <!-- Archive Filter Tabs -->
+          <div class="flex flex-wrap gap-2 text-xs font-mono">
+            <button data-archive-filter="all" class="filter-tab-blueprint active">All (4)</button>
+            <button data-archive-filter="commercial" class="filter-tab-blueprint">Commercial & SQL</button>
+            <button data-archive-filter="automation" class="filter-tab-blueprint">Automation</button>
+            <button data-archive-filter="quality" class="filter-tab-blueprint">Data Quality & BI</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          
+          <!-- Archive Card 1: Retail Sales Margin Analysis -->
+          <div data-archive-item="commercial" class="reveal-blueprint-card delay-1 blueprint-card p-5 space-y-3">
+            <div class="flex items-center justify-between text-xs font-mono">
+              <span class="text-blueprint-blue font-bold">RETAIL MARGIN ANALYSIS</span>
+              <span class="technical-pill amber">-77% Margin Collapse</span>
+            </div>
+            <h4 class="text-base font-bold text-[#0F172A]">Discount Threshold vs Profit Margin Degradation</h4>
+            <p class="text-xs text-[#475569] leading-relaxed">
+              Multi-table SQL and Python exploratory analysis across 9,994 order records uncovering that commercial discounts exceeding 40% caused a -77% profit margin collapse. Built Power BI drill-through dashboards establishing pricing guardrails.
+            </p>
+            <div class="pt-2 border-t border-[#E2E8F0] flex items-center justify-between text-xs font-mono">
+              <span class="text-[#64748B]">SQL · Python · Power BI</span>
+              <span class="text-slate-900 font-semibold">9,994 Orders</span>
+            </div>
+          </div>
+
+          <!-- Archive Card 2: Automated Web Scraping Pipeline -->
+          <div data-archive-item="automation" class="reveal-blueprint-card delay-2 blueprint-card p-5 space-y-3">
+            <div class="flex items-center justify-between text-xs font-mono">
+              <span class="text-blueprint-teal font-bold">DATA HARVESTING PIPELINE</span>
+              <span class="technical-pill teal">3 BI Dashboards</span>
+            </div>
+            <h4 class="text-base font-bold text-[#0F172A]">Automated Web Scraping & Reporting Architecture</h4>
+            <p class="text-xs text-[#475569] leading-relaxed">
+              Automated multi-source web scraping pipeline harvesting 500+ daily data points into Excel and feeding three executive Power BI dashboards with scheduled refreshes via n8n workflows, eliminating manual data entry.
+            </p>
+            <div class="pt-2 border-t border-[#E2E8F0] flex items-center justify-between text-xs font-mono">
+              <span class="text-[#64748B]">Python · n8n · Power BI</span>
+              <span class="text-slate-900 font-semibold">500+ Daily Points</span>
+            </div>
+          </div>
+
+          <!-- Archive Card 3: Data Tidy (Beta) -->
+          <div data-archive-item="quality automation" class="reveal-blueprint-card delay-3 blueprint-card p-5 space-y-3">
+            <div class="flex items-center justify-between text-xs font-mono">
+              <span class="text-blueprint-blue font-bold">DATA TIDY (BETA)</span>
+              <span class="technical-pill blue">Automated Audits</span>
+            </div>
+            <h4 class="text-base font-bold text-[#0F172A]">Automated Data Quality & Validation Engine</h4>
+            <p class="text-xs text-[#475569] leading-relaxed">
+              Automated validation engine programmatically resolving 4+ critical data-quality issue types (type mismatch, missing bounds, outlier spikes, encoding corruptions) with automated before/after provenance audit reports.
+            </p>
+            <div class="pt-2 border-t border-[#E2E8F0] flex items-center justify-between text-xs font-mono">
+              <span class="text-[#64748B]">Python · Pandas · Data QA</span>
+              <span class="text-slate-900 font-semibold">4+ Issue Types</span>
+            </div>
+          </div>
+
+          <!-- Archive Card 4: VisoryBI / DevTrust / Cyclosys -->
+          <div data-archive-item="quality" class="reveal-blueprint-card delay-4 blueprint-card p-5 space-y-3">
+            <div class="flex items-center justify-between text-xs font-mono">
+              <span class="text-blueprint-blue font-bold">SPECIALIZED ENTERPRISE BUILDS</span>
+              <span class="technical-pill blue">Enterprise QA</span>
+            </div>
+            <h4 class="text-base font-bold text-[#0F172A]">VisoryBI, DevTrust, Cyclosys & HR Analytics</h4>
+            <p class="text-xs text-[#475569] leading-relaxed">
+              Suite of analytical architectures: VisoryBI offline reporting (18+ templates), DevTrust SHA-256 project-fingerprint audit concept, Cyclosys 100 MW data-centre sustainability model, and a 6-chart departmental workforce dashboard.
+            </p>
+            <div class="pt-2 border-t border-[#E2E8F0] flex items-center justify-between text-xs font-mono">
+              <span class="text-[#64748B]">Power BI · SHA-256 · Workforce</span>
+              <span class="text-slate-900 font-semibold">18+ Templates</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 4: PROFESSIONAL EXPERIENCE & EDUCATION
+         ========================================================================== -->
+    <section id="experience" class="reveal-blueprint-section py-20 border-b border-[#E2E8F0]">
+      <div class="container-blueprint">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          
+          <!-- Experience (7 Cols) -->
+          <div class="lg:col-span-7 space-y-6">
+            <div>
+              <div class="technical-pill blue mb-2">Beruflicher Werdegang</div>
+              <h3 class="text-2xl font-bold text-[#0F172A]">Work Experience</h3>
+            </div>
+
+            <!-- Role 1: SDL Creative Groups -->
+            <div class="blueprint-card p-6 border-l-4 border-l-[#1E3A8A] space-y-3">
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <h4 class="text-lg font-bold text-[#0F172A]">Data Analyst</h4>
+                  <div class="text-xs font-mono text-blueprint-blue">SDL Creative Groups</div>
+                </div>
+                <div class="text-right">
+                  <span class="technical-pill blue">Apr 2026 – Present</span>
+                  <div class="text-[11px] font-mono text-blueprint-teal font-semibold mt-1">Full-time Role</div>
+                </div>
+              </div>
+
+              <div class="p-2.5 rounded bg-[#F0FDFA] border border-[#CCFBF1] text-xs font-mono text-blueprint-teal font-medium">
+                Joined as analyst intern (Mar 2026); moved to full-time within one month based on delivered analytical impact.
+              </div>
+
+              <ul class="space-y-2 text-xs text-[#475569] leading-relaxed">
+                <li class="flex items-start gap-2">
+                  <span class="text-blueprint-blue font-bold">•</span>
+                  <span>Built Power BI reporting with KPI and drill-through views across HR, sentiment, and e-commerce research.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-blueprint-blue font-bold">•</span>
+                  <span>Analyzed high-dimensional sentiment and workforce data to support quantitative executive decisions.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-blueprint-blue font-bold">•</span>
+                  <span>Created a departmental performance-scoring framework adopted company-wide for annual review decisions.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-blueprint-blue font-bold">•</span>
+                  <span>Automated recurring reporting tasks and ETL data pipelines with n8n workflows.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Role 2: E-Soft IT Solutions -->
+            <div class="blueprint-card p-6 border-l-4 border-l-[#CBD5E1] space-y-3">
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <h4 class="text-lg font-bold text-[#0F172A]">Web Development Intern</h4>
+                  <div class="text-xs font-mono text-[#64748B]">E-Soft IT Solutions</div>
+                </div>
+                <span class="technical-pill">2024</span>
+              </div>
+
+              <ul class="space-y-2 text-xs text-[#475569] leading-relaxed">
+                <li class="flex items-start gap-2">
+                  <span class="text-[#64748B] font-bold">•</span>
+                  <span>Built front-end pages and web components in HTML and CSS within Agile-style sprint cycles.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-[#64748B] font-bold">•</span>
+                  <span>Collaborated with design teams on user journey wireframing and cross-browser consistency testing.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Education & Languages (5 Cols) -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <div class="technical-pill teal mb-2">Ausbildung & Qualifikationen</div>
+              <h3 class="text-2xl font-bold text-[#0F172A]">Education & Mobility</h3>
+            </div>
+
+            <!-- Degree Card -->
+            <div class="blueprint-card p-6 space-y-3">
+              <div class="text-xs font-mono text-blueprint-blue font-bold uppercase">Academic Degree</div>
+              <h4 class="text-base font-bold text-[#0F172A]">B.Tech in Artificial Intelligence & Data Science</h4>
+              <div class="text-xs font-mono text-[#475569]">M.I.E.T. Engineering College · Anna University</div>
+              <p class="text-xs text-[#475569] leading-relaxed">
+                Rigorous curriculum spanning stochastic signal processing, machine learning theory, high-throughput database systems, and statistical quality validation.
+              </p>
+            </div>
+
+            <!-- Language Proficiency -->
+            <div class="blueprint-card p-6 space-y-3">
+              <div class="text-xs font-mono text-blueprint-teal font-bold uppercase">Language Proficiencies</div>
+              <div class="space-y-2 text-xs font-mono">
+                <div class="flex items-center justify-between p-2 rounded bg-white border border-[#CBD5E1]">
+                  <span class="text-[#0F172A] font-bold">English</span>
+                  <span class="text-blueprint-blue font-semibold">Fluent (Working Language)</span>
+                </div>
+                <div class="flex items-center justify-between p-2 rounded bg-white border border-[#CBD5E1]">
+                  <span class="text-[#0F172A] font-bold">German</span>
+                  <span class="text-blueprint-teal font-semibold">A1 in Progress</span>
+                </div>
+                <div class="flex items-center justify-between p-2 rounded bg-white border border-[#CBD5E1]">
+                  <span class="text-[#0F172A] font-bold">Tamil</span>
+                  <span class="text-[#475569]">Native</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Relocation Notice -->
+            <div class="blueprint-card p-4 border border-[#BFDBFE] bg-[#EFF6FF] text-xs font-mono text-[#1E3A8A]">
+              <div class="font-bold mb-1"><i class="fa-solid fa-plane-departure text-blueprint-blue mr-1"></i> Target Geography: Germany</div>
+              <div>Available for full-time Data Analyst and Automotive R&D telemetry roles with direct relocation readiness.</div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 5: GERMAN COMPLIANCE FOOTER (IMPRESSUM & DATENSCHUTZ)
+         § 5 TMG / DSGVO Declarations
+         ========================================================================== -->
+    <section id="compliance" class="reveal-blueprint-section py-20 bg-white border-b border-[#E2E8F0]">
+      <div class="container-blueprint">
+        
+        <div class="max-w-2xl mb-10">
+          <div class="technical-pill blue mb-2">Rechtliche Hinweise & Datenschutz</div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#0F172A]">
+            Impressum & Legal Compliance (§ 5 TMG)
+          </h2>
+          <p class="text-[#475569] text-xs mt-1">
+            Rechtlich vorgeschriebene Angaben für geschäftsmäßige Telemedien gemäß § 5 Digitale-Dienste-Gesetz (DDG) / § 5 TMG sowie Datenschutzerklärung (DSGVO).
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          
+          <!-- Impressum Box -->
+          <div class="legal-box space-y-3">
+            <h4 class="font-mono text-sm font-bold text-blueprint-blue uppercase tracking-wider border-b border-[#E2E8F0] pb-2">
+              Impressum (§ 5 TMG / DDG)
+            </h4>
+            <div class="font-mono text-xs space-y-1 text-[#0F172A]">
+              <div class="font-bold">Angaben gemäß § 5 TMG:</div>
+              <div>Mohamed Hashim</div>
+              <div>Tamil Nadu, Indien</div>
+              <div class="text-[#64748B] text-[11px]">[Vollständige Postanschrift auf Anfrage zur Bewerbungsverifizierung verfügbar]</div>
+            </div>
+
+            <div class="font-mono text-xs space-y-1 text-[#0F172A] pt-2 border-t border-[#E2E8F0]">
+              <div class="font-bold">Kontakt:</div>
+              <div>E-Mail: <a href="mailto:hashimcomcod@gmai.com" class="text-blueprint-blue hover:underline">hashimcomcod@gmai.com</a></div>
+              <div>Telefon: +91 99444 04775</div>
+            </div>
+
+            <div class="text-[11px] text-[#475569] pt-2 border-t border-[#E2E8F0]">
+              <strong>Berufsbezeichnung / Qualifikation:</strong><br>
+              Data Analyst / B.Tech in Artificial Intelligence & Data Science (M.I.E.T. Engineering College, Anna University).
+            </div>
+          </div>
+
+          <!-- Datenschutz (DSGVO) Box -->
+          <div class="legal-box space-y-3">
+            <h4 class="font-mono text-sm font-bold text-blueprint-teal uppercase tracking-wider border-b border-[#E2E8F0] pb-2">
+              Datenschutzerklärung (DSGVO)
+            </h4>
+            <div class="text-xs text-[#475569] space-y-2">
+              <p>
+                <strong>1. Datenschutz auf einen Blick:</strong><br>
+                Der Betreiber dieser Seiten nimmt den Schutz Ihrer persönlichen Daten sehr ernst. Diese Webseite dient rein der beruflichen Präsentation im Rahmen von Bewerbungsverfahren.
+              </p>
+              <p>
+                <strong>2. Keine Tracking-Cookies & keine Drittanbieter-Analyse:</strong><br>
+                Auf dieser Webseite werden <strong>keine Tracking-Cookies</strong>, kein Google Analytics und keine Werbe-Tracker eingesetzt. Es erfolgt keine Weitergabe personenbezogener Daten an Dritte.
+              </p>
+              <p>
+                <strong>3. Kontaktaufnahme:</strong><br>
+                Wenn Sie per E-Mail oder Telefon Kontakt aufnehmen, werden Ihre übermittelten Angaben ausschließlich zum Zweck der Bearbeitung der Anfrage verarbeitet.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 6: DIRECT CONTACT ACTION SECTION
+         ========================================================================== -->
+    <section id="contact" class="reveal-blueprint-section py-20 bg-[#F1F5F9]">
+      <div class="container-blueprint max-w-3xl text-center space-y-6">
+        
+        <div class="technical-pill blue mx-auto">
+          Direkte Kontaktaufnahme
+        </div>
+
+        <h2 class="text-3xl sm:text-4xl font-bold text-[#0F172A] tracking-tight">
+          Let's discuss telemetry, signal validation, and analytics roles in Germany.
+        </h2>
+
+        <p class="text-[#475569] text-sm max-w-xl mx-auto leading-relaxed">
+          Available for full-time Data Analyst and Automotive R&D positions. Relocation ready for Germany.
+        </p>
+
+        <!-- Direct Channels -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4">
+          <a href="mailto:hashimcomcod@gmai.com" class="p-4 rounded bg-white border border-[#CBD5E1] hover:border-blueprint-blue transition-all group text-center">
+            <i class="fa-solid fa-envelope text-blueprint-blue text-lg mb-1.5"></i>
+            <div class="text-[10px] font-mono text-[#64748B]">E-MAIL</div>
+            <div class="text-xs font-mono font-bold text-[#0F172A] group-hover:text-blueprint-blue truncate mt-0.5">hashimcomcod@gmai.com</div>
+          </a>
+
+          <a href="tel:+919944404775" class="p-4 rounded bg-white border border-[#CBD5E1] hover:border-blueprint-teal transition-all group text-center">
+            <i class="fa-solid fa-phone text-blueprint-teal text-lg mb-1.5"></i>
+            <div class="text-[10px] font-mono text-[#64748B]">TELEFON</div>
+            <div class="text-xs font-mono font-bold text-[#0F172A] group-hover:text-blueprint-teal mt-0.5">+91 99444 04775</div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/mohamed-hashim-dataanalyst/" target="_blank" rel="noopener noreferrer" class="p-4 rounded bg-white border border-[#CBD5E1] hover:border-blueprint-blue transition-all group text-center">
+            <i class="fa-brands fa-linkedin text-blueprint-blue text-lg mb-1.5"></i>
+            <div class="text-[10px] font-mono text-[#64748B]">LINKEDIN</div>
+            <div class="text-xs font-mono font-bold text-[#0F172A] group-hover:text-blueprint-blue mt-0.5">mohamed-hashim</div>
+          </a>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-4">
+          <a href="mailto:hashimcomcod@gmai.com?subject=Data%20Analyst%20Role%20-%20Mohamed%20Hashim" class="btn-blueprint-primary text-xs py-2 px-5">
+            <i class="fa-solid fa-paper-plane mr-1.5"></i> Send Direct Email
+          </a>
+          <a href="../assets/Mohamed_Hashim_CV.pdf" download="Mohamed_Hashim_CV.pdf" class="btn-blueprint-secondary text-xs py-2 px-5">
+            <i class="fa-solid fa-download text-blueprint-blue mr-1.5"></i> Download Full Resume (PDF)
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- BLUEPRINT FOOTER -->
+  <footer class="border-t border-[#CBD5E1] py-8 bg-[#F8FAFC] text-xs font-mono text-[#64748B]">
+    <div class="container-blueprint flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <strong class="text-[#0F172A]">Mohamed Hashim</strong> · Automotive R&D & Telemetry Engineering Portfolio (Bauhaus Blueprint Edition)
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="#compliance" class="hover:text-blueprint-blue">Impressum (§ 5 TMG)</a>
+        <span>·</span>
+        <a href="#compliance" class="hover:text-blueprint-blue">Datenschutz</a>
+        <span>·</span>
+        <a href="../index.html" class="text-blueprint-blue font-bold">Dark Edition ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       CASE STUDY DRILLDOWN MODAL
+       ========================================================================== -->
+  <div id="blueprint-case-modal" class="blueprint-modal-overlay">
+    <div class="blueprint-modal-box p-6 sm:p-8 space-y-6">
+      
+      <div class="flex items-center justify-between pb-4 border-b border-[#CBD5E1]">
+        <div>
+          <span id="modal-case-domain" class="text-xs font-mono text-blueprint-blue font-bold uppercase tracking-wider">
+            Domain
+          </span>
+          <h3 id="modal-case-title" class="text-xl font-bold text-[#0F172A] mt-1">
+            Case Study Title
+          </h3>
+        </div>
+        <button id="close-blueprint-case-modal" class="p-2 text-slate-400 hover:text-slate-900 text-lg">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Verified Metrics -->
+      <div>
+        <div class="text-xs font-mono font-bold text-[#0F172A] uppercase mb-2">Verified System Metrics</div>
+        <div id="modal-case-metrics" class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <!-- Injected via blueprint.js -->
+        </div>
+      </div>
+
+      <!-- Problem Statement -->
+      <div>
+        <div class="text-xs font-mono font-bold text-[#0F172A] uppercase mb-1">Problem Definition</div>
+        <p id="modal-case-problem" class="text-xs text-[#475569] leading-relaxed">
+          Problem text...
+        </p>
+      </div>
+
+      <!-- Component / Data-Flow Blocks -->
+      <div>
+        <div class="text-xs font-mono font-bold text-[#0F172A] uppercase mb-2">Component & Data-Flow Pipeline</div>
+        <div id="modal-case-flow" class="space-y-2">
+          <!-- Injected via blueprint.js -->
+        </div>
+      </div>
+
+      <!-- Verified Impact Checklist -->
+      <div>
+        <div class="text-xs font-mono font-bold text-blueprint-teal uppercase mb-2">Verified Impact & Proof Points</div>
+        <ul id="modal-case-impact" class="space-y-2">
+          <!-- Injected via blueprint.js -->
+        </ul>
+      </div>
+
+      <!-- Stack -->
+      <div class="pt-4 border-t border-[#CBD5E1]">
+        <div class="text-xs font-mono font-bold text-[#0F172A] uppercase mb-2">Stack & Protocol Tags</div>
+        <div id="modal-case-stack" class="flex flex-wrap gap-2">
+          <!-- Injected via blueprint.js -->
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="blueprint-toast-container"></div>
+
+  <!-- Core Blueprint JavaScript -->
+  <script src="../js/blueprint.js"></script>
+</body>
+</html>
