@@ -365,7 +365,7 @@ header.site-header {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  padding: 0.65rem 2.6rem;
+  padding: 1.65rem 2.6rem;
   border-radius: 10px;
   font-family: var(--font-main);
   font-size: 0.85rem;
