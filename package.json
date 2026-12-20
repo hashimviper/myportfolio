@@ -1,0 +1,20 @@
+{
+  "name": "myportfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Mohamed Hashim — Data Analyst portfolio (static site for GitHub Pages)",
+  "scripts": {
+    "build": "npm run build:dark && npm run build:blueprint",
+    "build:dark": "tailwindcss -c tailwind.dark.config.js -i src/tailwind.css -o css/tailwind.css --minify",
+    "build:blueprint": "tailwindcss -c tailwind.blueprint.config.js -i src/tailwind.css -o css/tailwind-blueprint.css --minify",
+    "watch": "tailwindcss -c tailwind.dark.config.js -i src/tailwind.css -o css/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "@fontsource-variable/jetbrains-mono": "^5.1.0",
+    "@fontsource-variable/outfit": "^5.1.0",
+    "@fontsource/ibm-plex-mono": "^5.1.0",
+    "@fontsource/ibm-plex-sans": "^5.1.0",
+    "@fortawesome/fontawesome-free": "6.5.1",
+    "tailwindcss": "^3.4.17"
+  }
+}
